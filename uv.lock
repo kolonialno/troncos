@@ -1693,11 +1693,11 @@ wheels = [
 
 [[package]]
 name = "python-ipware"
-version = "4.1.1"
+version = "5.0.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/80/1c/dca9478d5e2c51c5effcc8fbc9903c40c59a8f107d2ef5ea2e4cf53085f0/python_ipware-4.1.1.tar.gz", hash = "sha256:fd6102058e74c29112b4376f8abbae718852c95f8de6965801de88ca9780d22f", size = 40567, upload-time = "2026-10-01T18:44:47.003Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/22/edb25e1f4f6639c76c64d07fe6e45518dcacf0390dd5083687898cc64f97/python_ipware-5.0.1.tar.gz", hash = "sha256:7bfc43b90f81b2942cef586efc4491cbc5c4e8d8781e568a461e9e8342e7d683", size = 49869, upload-time = "2026-11-29T11:34:06.394Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fb/63/4c5c354d10ec19d6258acc04cb8bbc36ba670019e2ad9c60e8289af9e845/python_ipware-4.1.1-py3-none-any.whl", hash = "sha256:52eedd4cb7bb9e1bb6b9dd92db974e729fe54be22e1389703e21c60344b9f039", size = 27636, upload-time = "2026-10-01T18:44:46.055Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/1d/66a0aab10426b04bf2f41c966e249e4811104040ba3658225bd09717760a/python_ipware-5.0.1-py3-none-any.whl", hash = "sha256:fd063d38eb414b5c39d7c1a7d58d444ce51ac3c59c387fb1c17132944d8a6179", size = 29470, upload-time = "2026-11-29T11:34:05.486Z" },
 ]
 
 [[package]]
@@ -2011,7 +2011,7 @@ requires-dist = [
     { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.19,<2" },
     { name = "opentelemetry-sdk", specifier = ">=1.19,<2" },
     { name = "pyroscope-io", marker = "extra == 'profiling'", specifier = ">=1.2.4,<2" },
-    { name = "python-ipware", specifier = ">=2,<5" },
+    { name = "python-ipware", specifier = ">=5,<6" },
     { name = "structlog-sentry", marker = "extra == 'sentry'", specifier = ">=2.0.0,<3" },
 ]
 provides-extras = ["grpc", "profiling", "sentry"]
