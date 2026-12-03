@@ -976,19 +976,19 @@ wheels = [
 
 [[package]]
 name = "mkdocs-github-admonitions-plugin"
-version = "0.1.1"
+version = "0.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mkdocs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/12/62/37f2080af26ec1d569bb21eb2a4d54f5ea54d36a92938abbbc37c6ab671b/mkdocs_github_admonitions_plugin-0.1.1.tar.gz", hash = "sha256:7f81520a0681b9955952d73b21ce99b923921830b6b6d1ace9b3fb95cd1fb61f", size = 5151, upload-time = "2025-06-02T09:45:12.321Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b6/43/5f42267ee4d4e4778b95c32522f067a1f7bda2fc4b4219252bc9026a5c65/mkdocs_github_admonitions_plugin-0.1.2.tar.gz", hash = "sha256:8815244121e7c92611f82f5abf22f2fc70ee729f9ce59c71d11eba35f3c5aba2", size = 5247, upload-time = "2026-11-06T09:08:48.801Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e8/a3/8cfd5d9a651612b0d2a15176341b040d43d27b063e17684cb353ec7ce789/mkdocs_github_admonitions_plugin-0.1.1-py3-none-any.whl", hash = "sha256:824dc821764171943c1043c88218d4af0329693870ba9be657f890d484a0aa85", size = 5493, upload-time = "2025-06-02T09:45:11.068Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/9d/40bd5d79bbb036b6c790a6898c6a87e41f61a0e3dbec50cbcb0213de206d/mkdocs_github_admonitions_plugin-0.1.2-py3-none-any.whl", hash = "sha256:00c8705cc2782a57dfb1d7fe8ec184f591efd1d0d87f089d8dc6619049ff7674", size = 5502, upload-time = "2026-11-06T09:08:47.705Z" },
 ]
 
 [[package]]
 name = "mkdocs-material"
-version = "9.7.7"
+version = "9.8.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "babel" },
@@ -1003,9 +1003,9 @@ dependencies = [
     { name = "pymdown-extensions" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f1/cd/c05d3a530ba7934f144fb45f7203cd236adc25c7bdcc34673d202f4b0278/mkdocs_material-9.7.7.tar.gz", hash = "sha256:c0649c065b1b0512d60aad8c10f947f8e455284475239b364b610f2deb4d0855", size = 4097923, upload-time = "2026-07-17T16:21:33.156Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/99/bf/c47389fa622b513c2d115eb4c16075ef04a5f4d8156039f46cb26e5c70a9/mkdocs_material-9.8.2.tar.gz", hash = "sha256:005d942bdbfa22efa049f4818c31d42fb36bed6d362adb641dd7a2e948078f9d", size = 4160697, upload-time = "2026-11-19T19:52:25.799Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ad/21/17c1bc9e6f47c972ad66fb2ac2568f99f90f1207eeb6fc3b34d094dba7b5/mkdocs_material-9.7.7-py3-none-any.whl", hash = "sha256:8ea9bb1737a5b524a5f9dcf2e1b4ebda8274ae3008aa7845720a97083bef708f", size = 9305438, upload-time = "2026-07-17T16:21:30.017Z" },
+    { url = "https://files.pythonhosted.org/packages/18/86/9204441dd9e224f1dc3f1a32edf6a474e84696bfa493c7df067dcde36366/mkdocs_material-9.8.2-py3-none-any.whl", hash = "sha256:ef1414cab33d64fcc13387e972af5ba4620f55f93482d1842933399ed2c69b02", size = 9302480, upload-time = "2026-11-19T19:52:22.436Z" },
 ]
 
 [[package]]
@@ -1045,7 +1045,7 @@ wheels = [
 
 [[package]]
 name = "mkdocs-techdocs-core"
-version = "1.7.1"
+version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1061,9 +1061,9 @@ dependencies = [
     { name = "pygments" },
     { name = "pymdown-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/c7/8f7d8e6b74c4d1bf38ebe79eca48d5f35414d35e30375c2c6c33c6c086fa/mkdocs_techdocs_core-1.7.1.tar.gz", hash = "sha256:61c9b42d32641ee768c5c2814f08a8d0470bb822b82789f3187ed8c7c197df62", size = 13862, upload-time = "2026-08-21T17:23:04.825Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6d/38/05b8547db1c14266ce57a5bc4e1d11a09b1adefe98767c3a48f56f134174/mkdocs_techdocs_core-2.0.0.tar.gz", hash = "sha256:3424998613d76f5fbb0a10adad89f16ef162bafb85f8c3732a83994126defee0", size = 13966, upload-time = "2026-12-03T14:00:33.952Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/08/a3239782ed43111caa0d3775b6800410cfe6a64b83126681be27964516ed/mkdocs_techdocs_core-1.7.1-py3-none-any.whl", hash = "sha256:6fb29ff01608ea7652af2f93d4ac559f33a498bbcced36cc11c7b3024973fb67", size = 14461, upload-time = "2026-08-21T17:23:03.829Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/e7/51f5cdb9fcae4b680c9b74311216b326fcbabde53cba75bdc28d65d1c6fb/mkdocs_techdocs_core-2.0.0-py3-none-any.whl", hash = "sha256:13e46f5433b91e36d0fe4fa603ab7ac786a76e8c3f1887c5dfda76a8459f0394", size = 14454, upload-time = "2026-12-03T14:00:32.997Z" },
 ]
 
 [[package]]
@@ -1297,11 +1297,20 @@ wheels = [
 
 [[package]]
 name = "plantuml-markdown"
-version = "3.11.2"
+version = "3.11.6"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/79/41/807c38a6c703ee9b94be4120102247691aeeb4aefea034eaf687ef515594/plantuml_markdown-3.11.2.tar.gz", hash = "sha256:700a6ebf5c265da488aafa3c376f27e23d604dc4a151ff811fc3aec156ed51a3", size = 32319, upload-time = "2026-04-18T06:09:53.132Z" }
+dependencies = [
+    { name = "certifi" },
+    { name = "charset-normalizer" },
+    { name = "idna" },
+    { name = "markdown" },
+    { name = "requests" },
+    { name = "six" },
+    { name = "urllib3" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c1/f1/40b7dfac528ca8bd6a6751095b7624f4dd15bdd5ed232a4e58ed3d6923c2/plantuml_markdown-3.11.6.tar.gz", hash = "sha256:860a9195d417b5c169145a707fee8cfc1f3bbe6d48acc6c8cf56f0d84f3306ec", size = 33314, upload-time = "2026-11-10T20:21:18.441Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a0/ca/e0afead2f0466b5af237cf01beaa04b6c7d9479b24ead4ad10cc3c7a4209/plantuml_markdown-3.11.2-py3-none-any.whl", hash = "sha256:45eb97fed669cc23c90593ae1d42122809bfc3693970a6edb0004c0dc20cde27", size = 20158, upload-time = "2026-04-18T06:09:51.581Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/e0/9606aebfd7d3695399c871a0dd6ec2c0949236b059f01b3c12d87c7795b5/plantuml_markdown-3.11.6-py3-none-any.whl", hash = "sha256:a1729a1b7f15f65ddc918fb570548d97cb14c7eb7dfb9e0b3ed97cac8b9f42b9", size = 20296, upload-time = "2026-11-10T20:21:16.8Z" },
 ]
 
 [[package]]
@@ -1541,15 +1550,15 @@ wheels = [
 
 [[package]]
 name = "pymdown-extensions"
-version = "11.0.1"
+version = "13.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "markdown" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/21/a9/5f0c535ba3b08fe09270c16808e053a968868242ecbd5676d4e3a488bf28/pymdown_extensions-11.0.1.tar.gz", hash = "sha256:dd2905ae6fc5b75582fafb139a1266ffc754705efa902aa50067fa7ff4f94ec0", size = 857113, upload-time = "2026-07-02T17:59:22.955Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fc/68/6da10ec6620ea74b621437f2d20df2e96f1c44dc3976c7136de4ebd0cc68/pymdown_extensions-13.1.2.tar.gz", hash = "sha256:724701395585d027fb18a6ad3377636570bac4f2917ed809f06cbc811d7e60bb", size = 902399, upload-time = "2026-11-20T18:44:39.775Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d6/54/da572c98c0b77626a91b5d3b89f0231d8bff5125c225420908632f8b342d/pymdown_extensions-11.0.1-py3-none-any.whl", hash = "sha256:db3943a62bab7e03af1364f0c4083e64b91fb097675a4b6cceccfbe9a77e5eb2", size = 269455, upload-time = "2026-07-02T17:59:21.271Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/4d/bef5fe206736149372215c13663d95eb13a377dca8bf95d4043afe088322/pymdown_extensions-13.1.2-py3-none-any.whl", hash = "sha256:20eec6babdadcdb47b5a91b3e69ff9f846d506e887125dcb027518c47d412693", size = 286286, upload-time = "2026-11-20T18:44:38.081Z" },
 ]
 
 [[package]]
@@ -2025,7 +2034,7 @@ dev = [
     { name = "fastapi", specifier = ">=0.128.0,<1" },
     { name = "grpcio", specifier = ">=1.76.0,<2" },
     { name = "ipython", specifier = ">=9.9.0,<10" },
-    { name = "mkdocs-techdocs-core", specifier = ">=1.6.1,<2" },
+    { name = "mkdocs-techdocs-core", specifier = ">=2,<3" },
     { name = "mypy", specifier = ">=2.3.1,<3" },
     { name = "pydantic", specifier = ">=2.12.5,<3" },
     { name = "pytest", specifier = ">=9.0.2,<10" },
