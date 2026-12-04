@@ -1900,15 +1900,15 @@ wheels = [
 
 [[package]]
 name = "structlog-sentry"
-version = "2.2.1"
+version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "sentry-sdk" },
     { name = "structlog" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a9/c8/a6d66c4a691a47c9c572ab84640012bb70c8c4f710763bd544236d98f278/structlog_sentry-2.2.1.tar.gz", hash = "sha256:78cf8751c7712e361d9d5e82fcde6c3f692a67e3e67068ccdd46448014636138", size = 6855, upload-time = "2024-11-12T14:31:51.695Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c9/f4/c16da74d9fb9f753b07b4b5583698cdde320848316e54108b2c78c89e8b8/structlog_sentry-2.3.0.tar.gz", hash = "sha256:e40db41f16094dfd4bfb36b92f42e24bf3dfd5cda5d1ec81143bd21b585b8117", size = 6927, upload-time = "2026-12-01T10:26:53.317Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e3/ba/1b1226db704c16426d59e1fcbeaf5138dbc5a50d424aab92b453d33add47/structlog_sentry-2.2.1-py3-none-any.whl", hash = "sha256:868c82348bc18b7d51ef8f878c57e82835c1758dba38f7589fa02a267096a95d", size = 11218, upload-time = "2024-11-12T14:31:50.594Z" },
+    { url = "https://files.pythonhosted.org/packages/28/77/56a5975ab4be48c3682bb5168bbbd1acb57869193a14bd97d1559fde879c/structlog_sentry-2.3.0-py3-none-any.whl", hash = "sha256:f137c6d8390d386eb16df3cee4cbef3e27de124b58a9d01063af9a28cba1af4b", size = 7215, upload-time = "2026-12-01T10:26:52.386Z" },
 ]
 
 [[package]]
