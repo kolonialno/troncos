@@ -31,7 +31,7 @@ Documentation = "https://github.com/kolonialno/troncos"
 
 [project.optional-dependencies]
 grpc = ["opentelemetry-exporter-otlp-proto-grpc>=1.19,<2"]
-profiling = ["pyroscope-io>=1.2.4,<2"]
+profiling = ["pyroscope-io>=2,<3"]
 sentry = ["structlog-sentry>=2.0.0,<3"]
 
 [dependency-groups]
