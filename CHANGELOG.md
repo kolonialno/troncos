@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.1.2](https://github.com/kolonialno/troncos/compare/8.1.1...8.1.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** support both python-ipware v4 and v5 ([#529](https://github.com/kolonialno/troncos/issues/529)) ([472f856](https://github.com/kolonialno/troncos/commit/472f856c295b676cc3130668d652aad51d3c99ec))
+
 ## [8.1.1](https://github.com/kolonialno/troncos/compare/8.1.0...8.1.1) (2026-11-13)
 
 
