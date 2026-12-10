@@ -2020,7 +2020,7 @@ requires-dist = [
     { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.19,<2" },
     { name = "opentelemetry-sdk", specifier = ">=1.19,<2" },
     { name = "pyroscope-io", marker = "extra == 'profiling'", specifier = ">=1.2.4,<2" },
-    { name = "python-ipware", specifier = ">=5,<6" },
+    { name = "python-ipware", specifier = ">=4,<6" },
     { name = "structlog-sentry", marker = "extra == 'sentry'", specifier = ">=2.0.0,<3" },
 ]
 provides-extras = ["grpc", "profiling", "sentry"]
