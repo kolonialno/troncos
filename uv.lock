@@ -1967,7 +1967,7 @@ wheels = [
 
 [[package]]
 name = "troncos"
-version = "8.1.1"
+version = "8.1.2"
 source = { editable = "." }
 dependencies = [
     { name = "ddtrace" },
