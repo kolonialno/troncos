@@ -18,6 +18,6 @@ Manually create a release PR from main branch
 ```bash
 npx release-please release-pr \
 --token=$(gh auth token) \
---repo-url=kolonialno/troncos
+--repo-url=kolonialno/troncos \
 --dry-run
 ```
