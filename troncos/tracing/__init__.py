@@ -1,9 +1,12 @@
-from typing import Any
+from typing import Any, TYPE_CHECKING
 
-from ddtrace.trace import Tracer
 from ddtrace.internal.service import ServiceStatusError
 from ._exporter import Exporter, ExporterType
 from ._writer import OTELWriter
+
+if TYPE_CHECKING:
+    # Importing 
+    from ddtrace.trace import Tracer
 
 __all__ = ["Exporter", "ExporterType", "configure_tracer", "create_trace_writer"]
 
@@ -29,7 +32,7 @@ def create_trace_writer(
     )
 
 
-def _replace_writer(_tracer: Tracer, writer: OTELWriter) -> None:
+def _replace_writer(_tracer: "Tracer", writer: OTELWriter) -> None:
     """Replace the writer used by the tracer."""
     try:
         _tracer._span_aggregator.writer.stop()
