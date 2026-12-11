@@ -1,6 +1,6 @@
 from typing import Any
 
-from ddtrace.trace import tracer, Tracer
+from ddtrace.trace import Tracer
 from ddtrace.internal.service import ServiceStatusError
 from ._exporter import Exporter, ExporterType
 from ._writer import OTELWriter
@@ -59,4 +59,5 @@ def configure_tracer(
         enabled=enabled,
     )
 
+    from ddtrace.trace import tracer  # Lazy import to avoid trace condition
     _replace_writer(tracer, writer)
