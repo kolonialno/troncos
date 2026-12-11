@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.1.3](https://github.com/kolonialno/troncos/compare/8.1.2...8.1.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* Bump ddtrace 4.17.2 -&gt; 4.17.3 ([#538](https://github.com/kolonialno/troncos/issues/538)) ([f7c3123](https://github.com/kolonialno/troncos/commit/f7c31236bc04f46077ebad455be4b5fb9d18b61f))
+
 ## [8.1.2](https://github.com/kolonialno/troncos/compare/8.1.1...8.1.2) (2026-12-10)
 
 
