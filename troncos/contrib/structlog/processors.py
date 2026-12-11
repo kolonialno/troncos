@@ -1,4 +1,4 @@
-from ddtrace.trace import tracer
+import ddtrace  # must be module import due to ddtrace magic
 
 from structlog.processors import LogfmtRenderer as LogFmt
 from structlog.types import EventDict, WrappedLogger
@@ -12,7 +12,7 @@ def trace_injection_processor(
     """
 
     # Try to get context from tracer
-    dd_context = tracer.current_trace_context()
+    dd_context = ddtrace.trace.tracer.current_trace_context()
 
     # Add context to log record if exists
     if dd_context:
