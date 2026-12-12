@@ -4,7 +4,7 @@
 
 [tools]
 python = "3.13.5"
-uv = "0.13.13"
+uv = "0.13.15"
 
 [tasks.install]
 description = "Install all dependencies (including extras)"
