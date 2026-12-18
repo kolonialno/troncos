@@ -1,4 +1,3 @@
-import asyncio
 import inspect
 import logging
 from collections.abc import Generator
@@ -135,7 +134,7 @@ def trace_function(
         return "This will be traced as a custom service"
     """
 
-    if fn and (callable(fn) or asyncio.iscoroutinefunction(fn)):
+    if fn and (callable(fn) or inspect.iscoroutinefunction(fn)):
         return _trace_function(fn, name, resource, service, span_type, attributes)
     else:
         # No args
@@ -203,7 +202,7 @@ def trace_class(
             if key.startswith("_"):
                 continue
             if not (
-                isinstance(value, FunctionType) or asyncio.iscoroutinefunction(value)
+                isinstance(value, FunctionType) or inspect.iscoroutinefunction(value)
             ):
                 continue
 
@@ -261,7 +260,7 @@ def trace_module(
     for key, value in list(frame.f_locals.items()):
         if key.startswith("_"):
             continue
-        if not (isinstance(value, FunctionType) or asyncio.iscoroutinefunction(value)):
+        if not (isinstance(value, FunctionType) or inspect.iscoroutinefunction(value)):
             continue
         if getattr(value, "__module__", None) != module_name:
             continue
