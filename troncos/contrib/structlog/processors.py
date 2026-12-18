@@ -1,5 +1,3 @@
-from ddtrace.trace import tracer
-
 from structlog.processors import LogfmtRenderer as LogFmt
 from structlog.types import EventDict, WrappedLogger
 
@@ -10,6 +8,8 @@ def trace_injection_processor(
     """
     Simple logging processor that adds a trace_id to the log record if available.
     """
+    # Import the tracer only when we we instantiate the injector processor
+    from ddtrace.trace import tracer
 
     # Try to get context from tracer
     dd_context = tracer.current_trace_context()

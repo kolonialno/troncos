@@ -1,9 +1,10 @@
-from typing import Any
+from typing import Any, TYPE_CHECKING
 
-from ddtrace.trace import tracer, Tracer
-from ddtrace.internal.service import ServiceStatusError
 from ._exporter import Exporter, ExporterType
-from ._writer import OTELWriter
+
+if TYPE_CHECKING:
+    from ddtrace.trace import Tracer
+    from ._writer import OTELWriter
 
 __all__ = ["Exporter", "ExporterType", "configure_tracer", "create_trace_writer"]
 
@@ -14,13 +15,14 @@ def create_trace_writer(
     service_name: str,
     exporter: Exporter | None = None,
     resource_attributes: dict[str, Any] | None = None,
-) -> OTELWriter:
+) -> "OTELWriter":
     """Create a trace writer that writes traces to the otel tracing backend."""
 
     if exporter is None:
         exporter = Exporter()
 
     # Initialize our custom writer used to handle ddtrace spans.
+    from ._writer import OTELWriter  # Lazy import to avoid race condition
     return OTELWriter(
         enabled=enabled,
         service_name=service_name,
@@ -29,8 +31,10 @@ def create_trace_writer(
     )
 
 
-def _replace_writer(_tracer: Tracer, writer: OTELWriter) -> None:
+def _replace_writer(_tracer: "Tracer", writer: "OTELWriter") -> None:
     """Replace the writer used by the tracer."""
+    from ddtrace.internal.service import ServiceStatusError  # Lazy import to avoid trace condition
+
     try:
         _tracer._span_aggregator.writer.stop()
     except ServiceStatusError:
@@ -40,6 +44,7 @@ def _replace_writer(_tracer: Tracer, writer: OTELWriter) -> None:
     _tracer._recreate()
 
     # Make sure the new writer is used
+    from ._writer import OTELWriter  # Lazy import to avoid race condition
     assert isinstance(_tracer._span_aggregator.writer, OTELWriter)
 
 
@@ -59,4 +64,5 @@ def configure_tracer(
         enabled=enabled,
     )
 
+    from ddtrace.trace import tracer  # Lazy import to avoid trace condition
     _replace_writer(tracer, writer)
