@@ -76,6 +76,7 @@ implicit_reexport = true
 
 [tool.pytest.ini_options]
 minversion = 6.0
+asyncio_default_fixture_loop_scope = "function"
 python_files = "test_*.py"
 python_functions = "test_*"
 cache_dir = ".pytest_cache"
